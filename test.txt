@@ -1,0 +1,7 @@
+cURL -H 'Content-Type: application/json' \
+    -d '{"title":"Title1", "body":"body text 1"}' \
+    -X POST \
+    http://127.0.0.1:8000/notes
+    
+
+cURL http://127.0.0.1:8000/notes
